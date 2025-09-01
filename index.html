@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio - Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About Me</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-content fade-in">
+      <h1>Hi, I'm a Web Developer</h1>
+      <p class="tagline">Creating modern, responsive, and engaging web experiences</p>
+      <div class="hero-photo-wrapper">
+        <img src="assets/profile.jpg" alt="Professional Photo" class="hero-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about-section fade-in">
+    <h2>About Me</h2>
+    <p>
+      I am a motivated engineering student with a keen interest in emerging technologies such as Artificial Intelligence and Machine Learning. 
+      Adept in programming languages like Java, C, and C++, with additional experience in social media marketing and content creation. 
+      I am seeking opportunities to apply my skills in a challenging environment and gain practical experience.
+    </p>
+    <div class="education-experience">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong>University Education:</strong> Bachelor of Technology in Computer Science Engineering from Amity University Kolkata with a CGPA of 8.21</li>
+          <li><strong>Higher Secondary Education:</strong> Completed Higher Secondary/ISC from Douglas Memorial Higher Secondary School with an overall percentage of 85.75%</li>
+          <li><strong>Secondary Education:</strong> Completed Secondary/ICSE from Douglas Memorial Higher Secondary School with an overall percentage of 92%</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Professional Experience</h3>
+        <p>Internships and projects including web-based applications like stopwatch, tic-tac-toe, and other web development projects demonstrating skills in HTML, CSS, JavaScript, and React.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section fade-in">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <!-- Skill Cards with progress bars -->
+      <div class="skill-card">
+        <h3>Java</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 80%;"></div>
+        </div>
+        <span>80%</span>
+      </div>
+      <div class="skill-card">
+        <h3>C</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 75%;"></div>
+        </div>
+        <span>75%</span>
+      </div>
+      <div class="skill-card">
+        <h3>C++</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 70%;"></div>
+        </div>
+        <span>70%</span>
+      </div>
+      <div class="skill-card">
+        <h3>Python</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 65%;"></div>
+        </div>
+        <span>65%</span>
+      </div>
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%;"></div>
+        </div>
+        <span>90%</span>
+      </div>
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%;"></div>
+        </div>
+        <span>85%</span>
+      </div>
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 80%;"></div>
+        </div>
+        <span>80%</span>
+      </div>
+      <div class="skill-card">
+        <h3>Canva</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 55%;"></div>
+        </div>
+        <span>90%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section fade-in">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <!-- Project cards for all requested projects -->
+      <div class="project-card">
+        <h3>Stopwatch Web Application</h3>
+        <p>A multi-functional stopwatch web app built with HTML, CSS, and JavaScript supporting start, stop, reset, and lap functionalities.</p>
+        
+      </div>
+      <div class="project-card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>An interactive Tic Tac Toe web game with two-player mode featuring a visually appealing UI inspired by a modern design.</p>
+        </div>
+
+      <div class="project-card">
+        <h3>Interactive Navigation Menu</h3>
+        <p>An interactive navigation menu that changes color or style when scrolled or when hovering over a menu item.</p> 
+      </div>
+
+      <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A clean, modern portfolio website showcasing personal skills, projects, and accomplishments with smooth scroll and form validations.</p>
+        
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section fade-in">
+    <h2>Contact Me</h2>
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+      </div>
+      <button type="submit" class="btn submit-btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
